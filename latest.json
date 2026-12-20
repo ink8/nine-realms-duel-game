@@ -1,0 +1,10 @@
+{
+  "version": "2bb139b1fb5e",
+  "url": "https://raw.githubusercontent.com/ink8/nine-realms-duel-game/main/game-2bb139b1fb5e.zip",
+  "size": 3027342,
+  "checksum": "dcac24dcac4725c2ecc914cbcbad6c3f4c9cc244a4cee98827010c41997d59b8",
+  "app": {
+    "version": "1.1",
+    "url": "https://github.com/ink8/nine-realms-duel-game/releases/download/app-latest/nine-realms-duel.apk"
+  }
+}
